@@ -1,0 +1,229 @@
+/* Shared styles for every page in the UNEB UACE 2026 portal */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f6f5;
+    color: #263238;
+    line-height: 1.6;
+}
+
+.container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: #124c3a;
+    line-height: 1.25;
+}
+
+.site-header {
+    background-color: #145a43;
+    color: #ffffff;
+    padding: 24px 0 14px;
+}
+
+.site-header h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.tagline {
+    margin: 8px 0 18px;
+    color: #e4f2eb;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    background-color: #24765a;
+}
+
+.nav-list a:hover,
+.nav-list a:focus,
+.nav-list a[aria-current="page"] {
+    background-color: #e2b84b;
+    color: #172b24;
+}
+
+.content-card {
+    background: #ffffff;
+    margin: 24px 0;
+    padding: 24px;
+    border: 1px solid #d6e1dc;
+    border-radius: 9px;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.05);
+}
+
+.square-list {
+    list-style-type: square;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.notice {
+    border-left: 5px solid #d6a52e;
+}
+
+.notice-text {
+    background: #fff7df;
+    border-left: 4px solid #d6a52e;
+    padding: 12px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    min-width: 650px;
+}
+
+caption {
+    caption-side: top;
+    font-weight: bold;
+    padding: 12px;
+    color: #124c3a;
+}
+
+th, td {
+    border: 1px solid #8b9b94;
+    padding: 11px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #145a43;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eaf2ee;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.help-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.help-form > label,
+fieldset legend {
+    font-weight: bold;
+    color: #124c3a;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #9aaba3;
+    border-radius: 5px;
+    font: inherit;
+    margin-bottom: 10px;
+}
+
+fieldset {
+    border: 1px solid #c7d4cd;
+    border-radius: 6px;
+    padding: 12px;
+    margin: 8px 0;
+}
+
+.choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin: 7px 16px 7px 0;
+}
+
+.submit-button,
+.button-link {
+    display: inline-block;
+    background: #145a43;
+    color: #ffffff;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.submit-button:hover,
+.button-link:hover {
+    background: #24765a;
+}
+
+.site-footer {
+    background: #123d30;
+    color: #ffffff;
+    padding: 22px 0;
+    margin-top: 35px;
+}
+
+.site-footer p {
+    margin: 5px 0;
+}
+
+.site-footer a {
+    color: #f4d77e;
+}
+
+.small-note {
+    font-size: 0.88rem;
+    color: #5b6862;
+}
+
+.site-footer .small-note {
+    color: #d7e5de;
+}
+
+@media (max-width: 600px) {
+    .site-header h1 {
+        font-size: 1.35rem;
+    }
+
+    .nav-list {
+        flex-direction: column;
+    }
+
+    .nav-list a {
+        width: 100%;
+    }
+
+    .content-card {
+        padding: 16px;
+    }
+}
